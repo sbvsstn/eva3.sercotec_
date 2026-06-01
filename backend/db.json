@@ -1,0 +1,24 @@
+﻿{
+  "services": [
+    {
+      "id": 1,
+      "title": "Marketing Digital",
+      "description": "Asesorías para redes sociales",
+      "image": "https://picsum.photos/400/300?1"
+    },
+
+    {
+      "id": 2,
+      "title": "Finanzas",
+      "description": "Apoyo financiero para empresas",
+      "image": "https://picsum.photos/400/300?2"
+    },
+
+    {
+      "id": 3,
+      "title": "Innovación",
+      "description": "Planes de crecimiento empresarial",
+      "image": "https://picsum.photos/400/300?3"
+    }
+  ]
+}
