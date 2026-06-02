@@ -1,0 +1,56 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title": "Marketing Digital",
+      "description": "Asesorías para redes sociales",
+      "image": "https://picsum.photos/400/300?1"
+    },
+    {
+      "id": 2,
+      "title": "Finanzas",
+      "description": "Apoyo financiero para empresas",
+      "image": "https://picsum.photos/400/300?2"
+    },
+    {
+      "id": 3,
+      "title": "Innovación",
+      "description": "Planes de crecimiento empresarial",
+      "image": "https://picsum.photos/400/300?3"
+    }
+  ],
+
+  "faq": [
+    {
+      "id": 1,
+      "question": "¿Cómo puedo agendar una asesoría?",
+      "answer": "Puedes completar el formulario de contacto."
+    },
+    {
+      "id": 2,
+      "question": "¿Los servicios tienen costo?",
+      "answer": "Muchos servicios son gratuitos para emprendedores."
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "María González",
+      "text": "Excelente atención y acompañamiento."
+    },
+    {
+      "id": 2,
+      "name": "Carlos Pérez",
+      "text": "Me ayudaron a mejorar mi negocio."
+    }
+  ],
+
+  "about": [
+    {
+      "id": 1,
+      "title": "Quiénes Somos",
+      "text": "Centro de Negocios Sercotec Santiago dedicado al apoyo de emprendedores y pequeñas empresas."
+    }
+  ]
+}
