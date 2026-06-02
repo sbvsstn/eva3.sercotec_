@@ -1,56 +1,54 @@
 {
   "services": [
     {
-      "id": 1,
+      "id": "1",
       "title": "Marketing Digital",
-      "description": "Asesorías para redes sociales",
+      "description": "Asesorías especializadas para potenciar la presencia de tu pyme en redes sociales y canales digitales.",
       "image": "https://picsum.photos/400/300?1"
     },
     {
-      "id": 2,
-      "title": "Finanzas",
-      "description": "Apoyo financiero para empresas",
+      "id": "2",
+      "title": "Finanzas y Contabilidad",
+      "description": "Apoyo financiero estratégico, gestión de costos y asesoramiento en postulación a fondos públicos.",
       "image": "https://picsum.photos/400/300?2"
     },
     {
-      "id": 3,
-      "title": "Innovación",
-      "description": "Planes de crecimiento empresarial",
+      "id": "3",
+      "title": "Innovación y Crecimiento",
+      "description": "Diseño de planes de escalamiento empresarial y adopción de nuevas tecnologías para tu negocio.",
       "image": "https://picsum.photos/400/300?3"
     }
   ],
-
   "faq": [
     {
-      "id": 1,
-      "question": "¿Cómo puedo agendar una asesoría?",
-      "answer": "Puedes completar el formulario de contacto."
+      "id": "1",
+      "question": "¿Cómo puedo agendar una asesoría en el Centro de Negocios?",
+      "answer": "Puedes registrarte y completar el formulario de contacto en nuestro sitio web para que un asesor te asigne una cita."
     },
     {
-      "id": 2,
-      "question": "¿Los servicios tienen costo?",
-      "answer": "Muchos servicios son gratuitos para emprendedores."
+      "id": "2",
+      "question": "¿Los servicios de SERCOTEC tienen algún costo?",
+      "answer": "No, todas las asesorías, capacitaciones y mentorías orientadas a emprendedores y pymes son completamente gratuitas."
     }
   ],
-
   "testimonials": [
     {
-      "id": 1,
+      "id": "1",
       "name": "María González",
-      "text": "Excelente atención y acompañamiento."
+      "text": "Excelente atención y acompañamiento en la creación de mi plan de negocios. ¡Crecí un 40% este año!"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Carlos Pérez",
-      "text": "Me ayudaron a mejorar mi negocio."
+      "text": "Las herramientas de marketing digital que me enseñaron cambiaron por completo la visibilidad de mi tienda."
     }
   ],
-
   "about": [
     {
-      "id": 1,
+      "id": "1",
       "title": "Quiénes Somos",
-      "text": "Centro de Negocios Sercotec Santiago dedicado al apoyo de emprendedores y pequeñas empresas."
+      "text": "El Centro de Negocios SERCOTEC Santiago está dedicado al apoyo integral, técnico y gratuito de emprendedores y pequeñas empresas locales."
     }
-  ]
+  ],
+  "contacts": []
 }
